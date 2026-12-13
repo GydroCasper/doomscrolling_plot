@@ -10,6 +10,7 @@ import {logger} from "./utils/logger"
 import {databaseRepository} from "./repositories/firestoreRepository"
 import {isInsignificantChange} from "./changeFilter"
 import {meetsThreshold} from "./threshold"
+import {formatError} from "./utils/error"
 
 export async function processSources() {
     const releaseLock = await databaseRepository.acquireRunLock()
@@ -29,7 +30,7 @@ export async function processSources() {
             try {
                 await processSource(src, lastChange, today, thisMonth, summary, snapshots)
             } catch (e: any) {
-                logger.info((`${src.id}: ERROR. ${e}`))
+                logger.info((`${src.id}: ERROR. ${formatError(e)}`))
                 summary.failed++
             }
         }

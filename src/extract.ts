@@ -2,7 +2,7 @@ import * as cheerio from "cheerio";
 import { HtmlFilterType, MatchConfig } from "./types.js";
 
 export function extractPart(html: string, match: MatchConfig): string {
-    const $ = cheerio.load(html);
+    const $ = cheerio.load(html, {xmlMode: match.xmlMode});
     const nodes = $(match.selector);
 
     if (nodes.length === 0) {

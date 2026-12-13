@@ -209,6 +209,20 @@ replayed individually.
 
 ## Configuration
 
+The replacement configurations for USD/RUB (CBR daily XML) and IMOEX
+(Smart-Lab index table) are in `config.backup.json`. Copy each source's `url`
+and replace its complete `match` map in Firestore. The crawler does not load
+this backup or override source IDs/URLs.
+
+Both sources extract only the numeric value, without percentage changes or
+transformers. `match.xmlMode: true` enables XML parsing for CBR's `Value`
+element; USD has a nominal of 1. Existing numeric change thresholds support
+the decimal comma. CBR may already publish tomorrow's official rate; IMOEX
+is a current quote rather than historical closing data. The first comparison
+can reflect the provider/format change. HTTPS uses standard certificate trust.
+
+Source errors include nested network/TLS error codes for diagnostics.
+
 Add or modify documents in the Firestore `sources` collection. Use the unique
 source ID as the document ID. A minimal source document contains:
 

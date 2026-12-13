@@ -30,6 +30,7 @@ export type PlaywrightOptions = {
 
 export type MatchConfig = {
     selector: string;           // CSS selector
+    xmlMode?: boolean;
     selectors?: string[];       // CSS selectors to extract parameters for transformer
     extract: ExtractMode;       // what to extract
     filters?: HtmlFilterType[];

@@ -85,27 +85,22 @@
   {
     "id": "usdrub-rate",
     "changeFilter": {"type": "numericThreshold", "step": 1},
-    "url": "https://iss.moex.com/iss/statistics/engines/futures/markets/indicativerates/securities/USD/RUB.json?limit=20&sort_order=DESC&iss.meta=off&iss.json=extended",
+    "url": "https://www.cbr.ru/scripts/XML_daily.asp",
     "frequency": "daily",
     "match": {
-      "extract": "json",
-      "jsonPath": "[1].securities",
-      "transformer": "percentChangeDifferentDay"
+      "extract": "text",
+      "xmlMode": true,
+      "selector": "Valute[ID='R01235'] > Value"
     }
   },
   {
     "id": "imoex-index",
     "changeFilter": {"type": "numericThreshold", "step": 100},
-    "url": "https://iss.moex.com/iss/history/engines/stock/markets/index/securities/IMOEX.json?limit=10&sort_order=TRADEDATE&sort_order_desc=desc&iss.meta=off&iss.json=extended",
+    "url": "https://smart-lab.ru/q/index_stocks/",
     "frequency": "daily",
     "match": {
-      "extract": "json",
-      "jsonPath": "[1].history",
-      "transformer": "percentChangeDifferentDay",
-      "transformerOptions": {
-        "dateField": "TRADEDATE",
-        "valueField": "CLOSE"
-      }
+      "extract": "text",
+      "selector": "tr:has(a[href='/q/index_stocks/IMOEX/']) .trades-table__price"
     }
   },
   {
@@ -287,7 +282,7 @@
     "id": "belarus-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Belarus#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#After_WW2) ~ table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#Present-day_Belarus) ~ table.wikitable:first tbody tr:last-child",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -545,6 +540,15 @@
     }
   },
   {
+    "id": "djibouti-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Djibouti#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "dominican-republic-demographics-registered-births-deaths-last-2-rows",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_the_Dominican_Republic#Vital_statistics",
     "match": {
@@ -584,7 +588,7 @@
     "id": "equatorial-guinea-demographics-vital-statistics-last-3-rows",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Equatorial_Guinea#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:nth-last-child(2), .mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:nth-last-child(3), .mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:nth-last-child(4)",
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-4)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -716,6 +720,15 @@
     }
   },
   {
+    "id": "guinea-bissau-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Guinea-Bissau#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "haiti-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Haiti#Vital_statistics",
     "match": {
@@ -809,7 +822,7 @@
     "id": "israel-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Israel",
     "match": {
-      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1628,7 +1641,7 @@
     "id": "uk-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_the_United_Kingdom#Vital_statistics",
     "match": {
-      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1637,7 +1650,7 @@
     "id": "ukraine-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Ukraine",
     "match": {
-      "selector": ".mw-heading:has(#After_WWII_\\(1945-present\\)) ~ table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#After_WWII_\\(1945-present\\)) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
