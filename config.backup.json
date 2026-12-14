@@ -318,7 +318,7 @@
     "id": "bolivia-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Bolivia#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#Births_and_deaths) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "selector": ".mw-heading:has(#Births_and_deaths) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -414,6 +414,15 @@
     }
   },
   {
+    "id": "cape-verde-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Cape_Verde#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "central-african-republic-demographics-vital-statistics-last-3-rows",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_the_Central_African_Republic#Vital_statistics",
     "match": {
@@ -454,6 +463,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Colombia#Vital_statistics",
     "match": {
       "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(2)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "comoros-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_the_Comoros#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -594,10 +612,28 @@
     }
   },
   {
+    "id": "eritrea-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Eritrea#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "estonia-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Estonia#Vital_statistics",
     "match": {
       "selector": ".mw-heading:has(#Present_Estonia) ~ table.wikitable:first tbody tr:nth-last-child(2)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "eswatini-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Eswatini#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -945,6 +981,15 @@
     }
   },
   {
+    "id": "lesotho-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Lesotho#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "liberia-demographics-vital-statistics-last-2-rows",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Liberia#Vital_statistics",
     "match": {
@@ -1003,6 +1048,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Madagascar#Vital_statistics",
     "match": {
       "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:nth-last-child(2)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "malawi-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Malawi#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1354,6 +1408,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Samoa",
     "match": {
       "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "sao-tome-and-principe-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
