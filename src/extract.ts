@@ -10,7 +10,8 @@ export function extractPart(html: string, match: MatchConfig): string {
         throw new Error(`Selector not found: ${match.selector}`);
     }
 
-    applyHtmlFilters($, nodes, match.filters ?? []);
+    const filters = match.filters ?? [];
+    applyHtmlFilters($, nodes, Array.isArray(filters) ? filters : [filters]);
 
     let extracted = "";
 

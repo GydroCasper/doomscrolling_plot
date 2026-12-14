@@ -2,6 +2,16 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {extractPart} from "../src/extract";
 
+test("a single filter string is applied as one filter", () => {
+    const extracted = extractPart('<p id="generated">Value<sup>[1]</sup></p>', {
+        selector: "p",
+        extract: "html",
+        filters: "cleanWikipediaMarkup"
+    });
+
+    assert.equal(extracted, "<p>Value</p>");
+});
+
 test("cleanWikipediaMarkup removes generated ids, inline styles, and superscript citations", () => {
     const html = `
         <table>

@@ -33,7 +33,7 @@ export type MatchConfig = {
     xmlMode?: boolean;
     selectors?: string[];       // CSS selectors to extract parameters for transformer
     extract: ExtractMode;       // what to extract
-    filters?: HtmlFilterType[];
+    filters?: HtmlFilterType | HtmlFilterType[];
     jsonPath?: string;
     transformer?: TransformerType;
     transformerOptions?: TransformerOptions;

@@ -594,6 +594,15 @@
     }
   },
   {
+    "id": "dominica-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Dominica#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "dominican-republic-demographics-registered-births-deaths-last-2-rows",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_the_Dominican_Republic#Vital_statistics",
     "match": {
@@ -765,6 +774,15 @@
     }
   },
   {
+    "id": "grenada-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Grenada#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "guatemala-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Guatemala#Vital_statistics",
     "match": {
@@ -785,6 +803,15 @@
   {
     "id": "guinea-bissau-demographics-vital-statistics-last-2-rows",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Guinea-Bissau#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "guyana-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Guyana#Vital_statistics",
     "match": {
       "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
@@ -949,6 +976,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Kenya#Vital_statistics",
     "match": {
       "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(2), section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "kiribati-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Kiribati#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"average\")):has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1125,6 +1161,15 @@
     }
   },
   {
+    "id": "marshall-islands-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_the_Marshall_Islands#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"average\")):has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "mauritania-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Mauritania#Vital_statistics",
     "match": {
@@ -1147,6 +1192,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Mexico#Vital_statistics",
     "match": {
       "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(-n+2)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "micronesia-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_the_Federated_States_of_Micronesia#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"average\")):has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1210,6 +1264,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Namibia#Vital_statistics",
     "match": {
       "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(-n+2)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "nauru-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Nauru#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"average\")):has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1323,6 +1386,15 @@
     }
   },
   {
+    "id": "palau-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Palau#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"average\")):has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "palestine-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Palestine",
     "match": {
@@ -1417,6 +1489,33 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Rwanda#Vital_statistics",
     "match": {
       "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "saint-kitts-and-nevis-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Saint_Kitts_and_Nevis#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "saint-lucia-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Saint_Lucia#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "saint-vincent-and-the-grenadines-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Saint_Vincent_and_the_Grenadines#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1758,7 +1857,7 @@
     "id": "us-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_the_United_States#Vital_statistics",
     "match": {
-      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(-n+2)",
+      "selector": "section[aria-labelledby='U.S._demographic_table'] table.wikitable > tbody > tr:has(> td:nth-child(4)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1768,6 +1867,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Uzbekistan",
     "match": {
       "selector": ".mw-heading:has(#Registered_birth_and_deaths) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "vanuatu-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Vanuatu#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"average\")):has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
