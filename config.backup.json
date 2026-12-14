@@ -207,6 +207,15 @@
     }
   },
   {
+    "id": "antigua-and-barbuda-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Antigua_and_Barbuda#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "argentina-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Argentina#Vital_statistics",
     "match": {
@@ -252,6 +261,15 @@
     }
   },
   {
+    "id": "bahamas-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_the_Bahamas#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "bahrain-demographics-registered-data-last-2-rows",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Bahrain",
     "match": {
@@ -292,6 +310,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Belgium",
     "match": {
       "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:last-child",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "belize-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Belize#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
