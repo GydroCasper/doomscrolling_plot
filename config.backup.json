@@ -892,9 +892,9 @@
   },
   {
     "id": "iraq-demographics-vital-statistics-last-row",
-    "url": "https://en.wikipedia.org/wiki/Demographics_of_Iraq#Vital_statistics",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Iraq#UN_estimates",
     "match": {
-      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(2)",
+      "selector": "section[aria-labelledby='UN_estimates'] table.wikitable:first tbody tr:has(> td:nth-child(4)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1215,6 +1215,15 @@
     }
   },
   {
+    "id": "monaco-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Monaco#Demographic_statistics",
+    "match": {
+      "selector": "section[aria-labelledby='Demographic_statistics'] table.wikitable:first tbody tr:has(> td:nth-child(4)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "mongolia-demographics-registered-births-deaths-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Mongolia#Registered_births_and_deaths",
     "match": {
@@ -1476,6 +1485,15 @@
     }
   },
   {
+    "id": "qatar-demographics-registered-births-deaths-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Qatar#Registered_births_and_deaths",
+    "match": {
+      "selector": "section[aria-labelledby='Registered_births_and_deaths'] table.wikitable:first tbody tr:has(> td:nth-child(4)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "romania-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Romania#After_World_War_II",
     "match": {
@@ -1534,6 +1552,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Samoa",
     "match": {
       "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "san-marino-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_San_Marino#Vital_statistics",
+    "match": {
+      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:has(> td:nth-child(4)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1624,6 +1651,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Slovenia#Vital_statistics",
     "match": {
       "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "solomon-islands-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Solomon_Islands#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1755,6 +1791,15 @@
     }
   },
   {
+    "id": "timor-leste-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Timor-Leste#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"average\")):has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
     "id": "togo-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Togo#Vital_statistics",
     "match": {
@@ -1804,6 +1849,15 @@
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Turkmenistan",
     "match": {
       "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(2)",
+      "extract": "html",
+      "filters": ["cleanWikipediaMarkup"]
+    }
+  },
+  {
+    "id": "tuvalu-demographics-vital-statistics-last-2-rows",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Tuvalu#Vital_statistics",
+    "match": {
+      "selector": "table.wikitable:has(th:icontains(\"average\")):has(th:icontains(\"live\"):icontains(\"births\")):has(th:icontains(\"deaths\")):first tbody tr:has(td:nth-child(8)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
