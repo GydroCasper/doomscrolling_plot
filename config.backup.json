@@ -525,7 +525,7 @@
     "id": "croatia-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Croatia#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#Births_and_deaths_after_WWII) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "selector": ".mw-heading:has(#Births_and_deaths_after_WWII) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1965,7 +1965,7 @@
     "id": "world-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_the_world#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:has(> td:nth-child(4)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
