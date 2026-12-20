@@ -300,7 +300,7 @@
     "id": "belarus-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Belarus#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#Present-day_Belarus) ~ table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#Present-day_Belarus) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -309,7 +309,7 @@
     "id": "belgium-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Belgium",
     "match": {
-      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -336,7 +336,7 @@
     "id": "bhutan-demographics-registered-births-deaths-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Bhutan",
     "match": {
-      "selector": ".mw-heading:has(#Registered_births_and_deaths) ~ table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#Registered_births_and_deaths) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
