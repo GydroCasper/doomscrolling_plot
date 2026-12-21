@@ -471,7 +471,7 @@
     "id": "chile-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Chile#Vital_statistics",
     "match": {
-      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:last-child",
+      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -480,7 +480,7 @@
     "id": "china-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_China#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#Births_and_deaths_since_1949) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "selector": ".mw-heading:has(#Births_and_deaths_since_1949) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -516,7 +516,7 @@
     "id": "costa-rica-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Costa_Rica#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }

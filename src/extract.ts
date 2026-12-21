@@ -42,7 +42,8 @@ function applyHtmlFilters(
                 nodes.find("[data-id]").removeAttr("data-id");
                 break;
             case "cleanWikipediaMarkup":
-                nodes.find("sup").remove();
+                nodes.find("sup, link").remove();
+                nodes.filter("link").remove();
                 nodes.removeAttr("id").removeAttr("style").removeAttr("about").removeAttr("align");
                 nodes.find("[id], [style], [about], [align]").removeAttr("id").removeAttr("style").removeAttr("about").removeAttr("align");
                 break;

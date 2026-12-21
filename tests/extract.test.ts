@@ -2,6 +2,17 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import {extractPart} from "../src/extract";
 
+test("cleanWikipediaMarkup removes TemplateStyles links while preserving values and anchors", () => {
+    const html = '<table><tr><td><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r123"><span class="tmp-color">11.8</span><a href="/wiki/Test">Source</a></td></tr></table>';
+    const extracted = extractPart(html, {
+        selector: "td",
+        extract: "html",
+        filters: ["cleanWikipediaMarkup"]
+    });
+    assert.equal(extracted, '<td><span class="tmp-color">11.8</span><a href="/wiki/Test">Source</a></td>');
+    assert.match(extractPart(html, {selector: "td", extract: "html"}), /<link /);
+});
+
 test("a single filter string is applied as one filter", () => {
     const extracted = extractPart('<p id="generated">Value<sup>[1]</sup></p>', {
         selector: "p",
