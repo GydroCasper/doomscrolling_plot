@@ -1020,7 +1020,7 @@
     "id": "laos-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Laos#Lao_statistics_bureau_estimates",
     "match": {
-      "selector": "table.wikitable:contains('Population'):contains('Natural increase') tbody tr:not(.mw-empty-elt):last",
+      "selector": "table.wikitable:contains('Population'):contains('Natural increase') tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1074,7 +1074,7 @@
     "id": "liechtenstein-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Liechtenstein#Vital_statistics_since_1901",
     "match": {
-      "selector": "caption:contains('Vital statistics since 1901') ~ tbody tr:last-child",
+      "selector": "caption:contains('Vital statistics since 1901') ~ tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1092,7 +1092,7 @@
     "id": "luxembourg-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Luxembourg#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#Vital_statistics) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
