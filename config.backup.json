@@ -1018,9 +1018,9 @@
   },
   {
     "id": "laos-demographics-vital-statistics-last-row",
-    "url": "https://en.wikipedia.org/wiki/Demographics_of_Laos#Lao_statistics_bureau_estimates",
+    "url": "https://en.wikipedia.org/wiki/Demographics_of_Laos#UN_estimates",
     "match": {
-      "selector": "table.wikitable:contains('Population'):contains('Natural increase') tbody tr:not(.mw-empty-elt):gt(-3)",
+      "selector": ".mw-heading:has(#UN_estimates) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
