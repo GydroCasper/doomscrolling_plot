@@ -1425,7 +1425,7 @@
     "id": "papua-new-guinea-demographics-un-estimates-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Papua_New_Guinea",
     "match": {
-      "selector": ".mw-heading:has(#UN_estimates) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "selector": ".mw-heading:has(#UN_estimates) ~ table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1470,7 +1470,7 @@
     "id": "poland-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Poland#Vital_statistics",
     "match": {
-      "selector": ".mw-heading:has(#After_World_War_II) ~ div table.wikitable:first tbody tr:last-child",
+      "selector": ".mw-heading:has(#After_World_War_II) ~ div table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1479,7 +1479,7 @@
     "id": "portugal-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Portugal#Vital_statistics",
     "match": {
-      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:not(.mw-empty-elt):last",
+      "selector": "section[aria-labelledby='Vital_statistics'] table.wikitable:first tbody tr:not(.mw-empty-elt):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
