@@ -417,7 +417,7 @@
     "id": "cambodia-demographics-un-estimates-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Cambodia#UN_estimates",
     "match": {
-      "selector": ".mw-heading:has(#UN_estimates) ~ table.wikitable:first tbody tr:contains('2025')",
+      "selector": ".mw-heading:has(#UN_estimates) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -876,7 +876,7 @@
     "id": "indonesia-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Indonesia#United_Nations_estimates",
     "match": {
-      "selector": ".mw-heading:has(#United_Nations_estimates) ~ table.wikitable:first tbody tr:contains('2025')",
+      "selector": ".mw-heading:has(#United_Nations_estimates) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1065,7 +1065,7 @@
     "id": "libya-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_Libya#UN_estimates",
     "match": {
-      "selector": ".mw-heading:has(#UN_estimates) ~ table.wikitable:first tbody tr:contains('2025')",
+      "selector": ".mw-heading:has(#UN_estimates) ~ table.wikitable:first tbody tr:nth-last-child(-n+2)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
@@ -1911,7 +1911,7 @@
     "id": "us-demographics-vital-statistics-last-row",
     "url": "https://en.wikipedia.org/wiki/Demographics_of_the_United_States#Vital_statistics",
     "match": {
-      "selector": "section[aria-labelledby='Historical_trends'] table.wikitable:first > tbody > tr:has(> td:nth-child(4)):gt(-3)",
+      "selector": "table.wikitable:has(th:contains(Year)):has(th:contains(Live)):has(th:contains(Deaths)):first > tbody > tr:has(> td:nth-child(4)):gt(-3)",
       "extract": "html",
       "filters": ["cleanWikipediaMarkup"]
     }
